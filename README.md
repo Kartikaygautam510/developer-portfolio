@@ -1,6 +1,6 @@
 # Kartikay Gautam — Developer Portfolio
 
-> BCA (Hons.) Cyber Security Student | K.R. Mangalam University, Gurugram | Batch 2025-30
+> BCA (Hons.) Cyber Security Student | K.R. Mangalam University, Gurugram | Batch 2026-30
 
 ---
 
